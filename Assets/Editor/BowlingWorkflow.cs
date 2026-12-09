@@ -56,6 +56,9 @@ public static class BowlingWorkflow
             Collider floorCollider = floor.GetComponent<Collider>();
             if (floorCollider != null)
                 floorCollider.enabled = false;
+            Renderer floorRenderer = floor.GetComponent<Renderer>();
+            if (floorRenderer != null)
+                floorRenderer.enabled = false;
             GameObject hole = new GameObject("RoomFloorHole");
             hole.transform.SetParent(floor.transform, false);
             AddBox(hole.transform, "FloorLeft", new Vector3(-2.42f, -0.1f, -3.25f), new Vector3(3.15f, 0.16f, 17.5f));
